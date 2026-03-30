@@ -1,0 +1,6 @@
+python-dotenv
+requests
+ollama
+streamlit
+reportlab
+python-docx
