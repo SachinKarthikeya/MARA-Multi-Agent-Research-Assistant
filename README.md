@@ -19,11 +19,23 @@ An intelligent AI agent-based system which searches the web, analyzes extracted 
 - Along with the report, the sources from where the information is extracted is also provided with links.
 - Users can download the generated report in PDF format for final draft or DOCX (Word Document) format for any additional manual changes.
 
+## Versions
+For this project, there are two versions which work separately:
+
+Version 1:
+- Changed the LLM from locally running Ollama model to API-based OpenAI model
+- Containerized the project using Docker and hosted using Render
+
+Version 2:
+- Original local Ollama model integrated
+- Docker containerization and Render hosting not performed.
+
 ## 🧰 Tech Stack
 
 - **Frontend**: Streamlit
 - **Backend**: SerpAPI, Reportlab, docx
 - **LLM**: Llama3.2:1b
+- **Deployment**: Docker and Render
 
 ## 📢 Future Enhancements
 
