@@ -5,7 +5,7 @@ An intelligent AI agent-based system which searches the web, analyzes extracted 
 ## 🚀 Features
 
 - **SerpAPI**: To search the web for raw information
-- **Llama3.2:1b**: To analyze data and create a structured report 
+- **Llama3.2:1b / Llama 3.1:8b**: To analyze data and create a structured report 
 - **Streamlit**: For an interactive dashboard
 - Provides citations for the report generated
 - Users can download the generated report in the form of either PDf or DOCX (Word Documnet)
@@ -19,7 +19,7 @@ An intelligent AI agent-based system which searches the web, analyzes extracted 
 - Along with the report, the sources from where the information is extracted is also provided with links.
 - Users can download the generated report in PDF format for final draft or DOCX (Word Document) format for any additional manual changes.
 
-## Versions
+## 📁 Versions
 For this project, there are two versions which work separately:
 
 Version 1:
@@ -34,7 +34,7 @@ Version 2:
 
 - **Frontend**: Streamlit
 - **Backend**: SerpAPI, Reportlab, docx
-- **LLM**: Llama3.2:1b
+- **LLM**: Llama3.2:1b / Llama3.1:8b(production)
 - **Deployment**: Docker and Render
 
 ## 📢 Future Enhancements
